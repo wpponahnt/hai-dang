@@ -52,12 +52,15 @@ div { line-height: 1.6; }
   <h3>From: Tờ nhân</h3>
   <p>Mới đó mà hai tháng ôn tập cùng nhau đã trôi qua rồi, trong khoảng thời gian đó đã có rất nhiều khoảnh khắc đẹp cùng nhau, từ mấy buổi đầu còn ngại ngại ít nói chuyện mà h loạn hết r=))), kể cả mấy lần giấu dép r e phải đi tìm khắp nơi nữa!!!!. Nghĩ tới mấy ngày cuối thấy cũng buồn, vì k biết sau kì này liệu còn có cơ hội gặp lại nhau đầy đủ như bây giờ hay k:(( Nhưng dù thế nào thì hiện tại, tụi mình hãy cùng nhau cố gắng hết sức, đáp lại những nỗ lực, kì vọng mà thầy cô đã đặt lên vai và cùng nhau chinh phục một kết quả thật xứng đáng nhé. Và btw, h nhìn con gấu bóng kia là e chỉ thấy toàn ảnh của a đang nằm lên nó thôi:)))</p>
 </div>
+<audio id="bgm" src="nhac.mp3" preload="auto" loop></audio>
 
 <script>
 function clickName() {
   let pass = prompt("Nhập mật khẩu vô nha (gợi ý là ngày tháng sinh của mình VD: 1907)");
   if (pass === "2104") {
     document.getElementById("letter").style.display = "block";
+    document.getElementById("bgm").play();
+
   } else {
     alert("Sai rồi, có phải Đăng không đấy?");
   }
