@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<style>
+  body {
+    background-color: #282B2E;
+   color:#f5f7fa ;
+      font-family: Candara, Calibri, Segoe, sans-serif;
+
+  }
+div { line-height: 1.6; }
+.letter {
+  display: none;
+  margin-top: 30px;
+  padding: 28px 26px;
+  background-color: #f0f8ff; /* giấy thư trắng lạnh */
+  color: #1f3a5f;
+  border-radius: 12px;
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.15);
+
+  line-height: 1.7;
+
+  animation: openLetter 0.6s ease forwards;
+}
+@keyframes openLetter {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+.letter h3 {
+  margin-top: 0;
+  font-weight: 600;
+}
+
+.letter p {
+  margin-top: 12px;
+}
+
+</style>
+<body>
+
+<h2>Secret động trời dành cho Hải Đăng</h2>
+
+<p onclick="clickName()">Ấn vô đây điii</p>
+<div id="letter" class="letter">
+  <h3>From: Tờ nhân</h3>
+  <p>Mới đó mà hai tháng ôn tập cùng nhau đã trôi qua rồi, trong khoảng thời gian đó đã có rất nhiều khoảnh khắc đẹp cùng nhau, từ mấy buổi đầu còn ngại ngại ít nói chuyện mà h loạn hết r=))), kể cả mấy lần giấu dép r e phải đi tìm khắp nơi nữa!!!!. Nghĩ tới mấy ngày cuối thấy cũng buồn, vì k biết sau kì này liệu còn có cơ hội gặp lại nhau đầy đủ như bây giờ hay k:(( Nhưng dù thế nào thì hiện tại, tụi mình hãy cùng nhau cố gắng hết sức, đáp lại những nỗ lực, kì vọng mà thầy cô đã đặt lên vai và cùng nhau chinh phục một kết quả thật xứng đáng nhé. Và btw, h nhìn con gấu bóng kia là e chỉ thấy toàn ảnh của a đang nằm lên nó thôi:)))</p>
+</div>
+
+<script>
+function clickName() {
+  let pass = prompt("Nhập mật khẩu vô nha (gợi ý là ngày tháng sinh của mình VD: 1907)");
+  if (pass === "1604") {
+    document.getElementById("letter").style.display = "block";
+  } else {
+    alert("Sai rồi, có phải An không đấy?");
+  }
+}
+  
+</script>
+
+
+</body>
+</html>
