@@ -12,17 +12,17 @@ div { line-height: 1.6; }
   display: none;
   margin-top: 30px;
   padding: 28px 26px;
-  background-color: #f0f8ff; /* giấy thư trắng lạnh */
+  background-color: #f0f8ff;
   color: #1f3a5f;
   border-radius: 12px;
-
-  box-shadow:
-    0 10px 25px rgba(0, 0, 0, 0.15);
-
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
   line-height: 1.7;
 
-  animation: openLetter 0.6s ease forwards;
+  transform: scaleX(0);
+  transform-origin: center;
+  animation: openPaper 0.6s ease forwards;
 }
+
 @keyframes openLetter {
   from {
     opacity: 0;
@@ -40,6 +40,17 @@ div { line-height: 1.6; }
 
 .letter p {
   margin-top: 12px;
+}
+
+  @keyframes openPaper {
+  from {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
 }
 
 </style>
